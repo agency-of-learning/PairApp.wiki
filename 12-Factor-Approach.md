@@ -1,5 +1,3 @@
-## 12 Factor Approach
-
 This project follows the [12factor methodology](https://12factor.net/) for building software-as-a-service applications. Specifically, this project adheres to the following 12 factors:
 
 - **Codebase:** One codebase tracked in version control, many deploys
