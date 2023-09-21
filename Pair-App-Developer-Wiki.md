@@ -1,5 +1,3 @@
-## Welcome to the Pair App Developer Wiki!
-
 This resource is your go-to guide for new developers joining our team. Here, you'll find everything you need to hit the ground running:
 1. [**12 Factor Approach**](https://github.com/agency-of-learning/PairApp/wiki/12-Factor-Approach): Learn about our development methodology, based on the 12-factor principles, which underpin our app's scalability and robustness.
 2. [**Git Workflow**](https://github.com/agency-of-learning/PairApp/wiki/The-Basics-of-Git-Flow,-here-at-Pair-App): Understand how we manage code using Git, from branching strategies to pull requests, ensuring efficient collaboration.
